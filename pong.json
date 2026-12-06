@@ -1,0 +1,9 @@
+{
+    "id":  "pong_20261206_182059",
+    "messages_consumed":  false,
+    "timestamp":  "2026-12-06T18:20:59.3139992+02:00",
+    "to":  "coding-agent",
+    "from":  "echo",
+    "type":  "pong",
+    "last_ping":  "hb_20261206_182058"
+}
